@@ -1,0 +1,14 @@
+{
+  "name": "DSS Sade Sati",
+  "short_name": "Sade Sati",
+  "description": "Your Sade Sati",
+  "start_url": ".",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#00004a",
+  "theme_color": "#00004a",
+  "icons": [
+    { "src": "https://i.postimg.cc/Pfc71zv4/Fuki-4-portal-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "https://i.postimg.cc/sf8L59GN/Fuki-4-portal-512x512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
